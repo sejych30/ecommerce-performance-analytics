@@ -1,0 +1,2 @@
+source_orders,order_fact_rows,distinct_order_fact_ids,missing_payments,missing_delivery_dates,missing_reviews,source_delivered_paid_brl,fact_delivered_paid_brl
+99441,99441,99441,1,8,646,15422461.77,15422461.77

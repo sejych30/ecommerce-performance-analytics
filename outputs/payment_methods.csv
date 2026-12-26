@@ -1,0 +1,5 @@
+payment_type,distinct_orders,payment_transactions,payment_value_brl
+credit_card,74304,74586,12101094.88
+boleto,19191,19191,2769932.58
+voucher,3679,5493,343013.19
+debit_card,1485,1486,208421.12
