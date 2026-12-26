@@ -1,49 +1,20 @@
-# Project Summary
+# Project summary | Olist marketplace performance
 
-## Project Title
-E-commerce Performance Analytics: Sales, Delivery and Customer Satisfaction Dashboard
+**Business challenge:** Identify operational opportunities to improve delivery reliability, understand sales performance and investigate customer satisfaction using relational marketplace data.
 
-## Overview
-This project analyses e-commerce performance using the Brazilian Olist dataset. The goal was to understand sales trends, delivery performance, customer satisfaction, seller performance, and payment behaviour using Python, SQL, and data visualisation.
+**Approach:** Analysed 99,441 source orders using SQL and Python. Built and tested an order-level reporting model, aggregating multiple item, payment and review records before joining to prevent duplicate counting. Created business KPIs, product-category and payment analysis, regional delivery comparisons, and a visual dashboard.
 
-## Tools Used
-- Python
-- Pandas
-- Matplotlib
-- MySQL
-- SQL
-- Jupyter Notebook
-- VS Code
+**Key evidence:**
 
-## Key Results
-- Analysed 115,712 final records across 96,469 delivered orders.
-- Total revenue was R$16.19M.
-- Average order value was R$167.80.
-- Average review score was 4.08 out of 5.
-- Late delivery rate was 6.53%.
-- Late deliveries had much lower review scores, averaging 2.25 compared with 4.21 for on-time deliveries.
-- Health and beauty was the highest revenue-generating category.
-- Credit card was the dominant payment method.
-- Delivery delays were concentrated in states such as AL, MA, SE, PI, and CE.
+- 96,478 delivered orders and R$15.42M in recorded delivered-order payments.
+- 6.77% of delivered orders with valid delivery dates were late (6,534 orders).
+- Late orders averaged 2.27/5 in reviews compared with 4.29/5 for on-time orders.
+- November 2017 had the highest observed monthly payment value (R$1.15M).
+- Health and beauty led item value (R$1.23M, excluding freight).
+- Rio de Janeiro recorded 1,495 late orders and a 12.11% late rate.
 
-## Business Insights
-The analysis showed that delivery performance has a strong impact on customer satisfaction. On-time deliveries received much higher review scores than late deliveries. Revenue was concentrated in a few strong product categories, especially health and beauty, watches and gifts, and bed bath table. Payment behaviour showed that credit card was the dominant method, and installment payments were linked with higher-value purchases.
+**Potential business value:** The findings provide a baseline to prioritise delivery bottlenecks, plan capacity around demand peaks, and evaluate major product categories. Recommendations include monitoring at-risk deliveries and investigating logistics by state using a combination of volume and rate. No measured business improvement is claimed.
 
-## Recommendations
-- Improve logistics performance in states with high late delivery rates.
-- Monitor high-revenue sellers using delivery and review metrics, not only sales.
-- Prioritise strong product categories while investigating categories with weaker review scores.
-- Continue supporting credit card and installment payment options.
-- Use delivery delay and review score patterns to improve customer experience.
+**Technical skills:** SQL aggregation and joins, data grain, quality assurance, Python, pandas, Matplotlib, database modelling, data visualisation, business analysis and analytical communication.
 
-## Skills Demonstrated
-- Data cleaning
-- SQL database creation
-- SQL querying
-- KPI analysis
-- Exploratory data analysis
-- Data visualisation
-- Business analysis
-- Customer satisfaction analysis
-- Delivery performance analysis
-
+The [validated analysis](README.md) supersedes the initial exploratory metrics. Original notebooks and MySQL scripts remain in the repository for context.
